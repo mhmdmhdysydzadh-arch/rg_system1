@@ -1,0 +1,13 @@
+<h2>Contracts</h2>
+
+<ul>
+    {% for contracts in contracts %}
+        <li>
+            <a href="{% url 'contract_detail' contracts.id %}">
+                {{ contracts.name }}
+            </a>
+        </li>
+        { % empty % }
+    </li> no contracts available
+    {% endfor %}
+</ul>

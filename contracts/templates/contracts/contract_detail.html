@@ -1,0 +1,13 @@
+<h2>{{ contracts.name }}</h2>
+
+<h3>Assets:</h3>
+
+<ul>
+    {% for asset in contracts.asset_set.all %}
+        <li>{{ asset.name }} - {{ asset.asset_type }}</li>
+    {% empty %}
+        <li>No assets</li>
+    {% endfor %}
+</ul>
+
+<a href="\">Back</a>
